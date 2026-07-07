@@ -284,6 +284,12 @@ Options::Options()
                 "",
                 "write bv abstraction as CNF to filename",
                 "write-cnf"),
+      write_cnf_map(this,
+                    Option::WRITE_CNF_MAP,
+                    "",
+                    "write map from named Bool/BV constants to DIMACS "
+                    "literals of the CNF written via --write-cnf to filename",
+                    "write-cnf-map"),
       rewrite_level(this,
                     Option::REWRITE_LEVEL,
                     Rewriter::LEVEL_MAX,
@@ -954,6 +960,7 @@ Options::data(Option opt)
     case Option::ADC_SAT_PROPAGATOR: return &adc_sat_propagator;
     case Option::WRITE_AIGER: return &write_aiger;
     case Option::WRITE_CNF: return &write_cnf;
+    case Option::WRITE_CNF_MAP: return &write_cnf_map;
     case Option::SEED: return &seed;
     case Option::VERBOSITY: return &verbosity;
     case Option::TIME_LIMIT_PER: return &time_limit_per;

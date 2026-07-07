@@ -1,0 +1,73 @@
+{
+  "atoms": [
+    "SentAcceptHasPropose"
+  ],
+  "auto_dafny_bridge_current_cnf": {
+    "dimacs_sha256": "63bd2f7f849532b50677bcf5e4214999f5f59305546996289f4ae19a9c7c9d9a",
+    "nclauses": 8961,
+    "note_zh": "这是当前自动 bridge 的参考输出，不是手写 golden。未来 translator 改进后可以变化，但语义必须仍与 handwritten case 对齐。",
+    "nvars": 1969,
+    "projection_width": 46
+  },
+  "bounds": {
+    "nmsgs": 1
+  },
+  "builder": {
+    "auto": "evaluation.protocols.dafny2smt.multipaxos.finite_cnf.build_auto_atom_cnf",
+    "handwritten": "evaluation.protocols.invariant.multipaxos.code.small_bound_cnf.auto_export_closure_cnf.AutoClosureFiniteMP",
+    "shape_feature_set": "core_lite"
+  },
+  "files": {
+    "analysis": "analysis/atom_analysis.json",
+    "auto_dafny_cnf": "cnf/auto_dafny_bridge.current.cnf",
+    "auto_dafny_smt2": "smt/auto_dafny_bridge.current.smt2",
+    "auto_dafny_var_ids": "metadata/auto_dafny_bridge_var_ids.json",
+    "dafny_invariant": "dafny/invariant.dfy",
+    "handwritten_cnf": "cnf/handwritten.cnf",
+    "handwritten_smt2": "smt/handwritten_query.smt2",
+    "handwritten_var_ids": "metadata/handwritten_var_ids.json",
+    "shape_features": "metadata/shape_features.json",
+    "translation_audit": "metadata/translation_audit.json"
+  },
+  "format": "dafny2smt-cnf-regression-case-v1",
+  "handwritten_cnf": {
+    "dimacs_sha256": "ba26e6cc0510da5936cdd5095da17986c0a615851c4ef2091451b1972bc0be76",
+    "nclauses": 8858,
+    "nvars": 1954,
+    "projection_width": 46
+  },
+  "label": "fixture_multipaxos_sent_accept_has_propose",
+  "note_zh": "自包含 Dafny-to-CNF 回归 fixture：包含相关 Dafny、插件 analysis tree、SMT-LIB 查询、手写 finite-CNF golden、当前自动 bridge CNF 参考输出和 shape/projection 元数据。",
+  "original_sources": [
+    {
+      "fixture": "multipaxos_sent_accept_has_propose/dafny/original_sources/spec.dfy",
+      "sha256": "dbf44c2cc1b1c7dce40515a597681abef09d65121abb65523d57937e33a4240b",
+      "source": "protocols/basilisk/multiPaxos/automate_gen2/spec.dfy"
+    },
+    {
+      "fixture": "multipaxos_sent_accept_has_propose/dafny/original_sources/distributedSystem.dfy",
+      "sha256": "df612436d536f8c8a451eff23a362b2c3c2dd64dc167260eafe5b4a0dd1367b8",
+      "source": "protocols/basilisk/multiPaxos/automate_gen2/distributedSystem.dfy"
+    },
+    {
+      "fixture": "multipaxos_sent_accept_has_propose/dafny/original_sources/types.dfy",
+      "sha256": "8f7f9c2439da93fad66d55fe4659c24c5d90dac9d787bb1d576b2a88bc1883fb",
+      "source": "protocols/basilisk/multiPaxos/types.dfy"
+    }
+  ],
+  "partition": "any",
+  "protocol": "multipaxos",
+  "sha256": {
+    "analysis": "0cd4dc123efc55ced860dadd947f155c93f82c1087dabc1e0308b86b343e125d",
+    "auto_dafny_cnf": "63bd2f7f849532b50677bcf5e4214999f5f59305546996289f4ae19a9c7c9d9a",
+    "auto_dafny_smt2": "cec1898c3976a5e833c23ab31cfd74bbb849b2f59c014f558592df1d801a4a6f",
+    "auto_dafny_var_ids": "b18ae0574d89bbcc8f8eef44ed486c0621c4ac9e3f1e1419f9e3efe1faa49df8",
+    "dafny_invariant": "5d0f2eef9adabf62597729f5597754f417e9f00cf270d230007ab5aeaa0a57d0",
+    "handwritten_cnf": "ba26e6cc0510da5936cdd5095da17986c0a615851c4ef2091451b1972bc0be76",
+    "handwritten_smt2": "6875362dff8ffe9261eda0dc570ccac289da2d1cefcbb5cf3b2ea8de19541eed",
+    "handwritten_var_ids": "03f81e6cc5ac69601ed95648f319c63c42d720f5dbd08e019fe4571654404781",
+    "shape_features": "f028464f96374d1122e4e7e8df9565568ee2df2aea94834cda7f8f3360d490f2",
+    "translation_audit": "0a664038a220464f9733357de5ea47f6f045753742babef651106cf73cf20274"
+  },
+  "source_mode": "plugin"
+}

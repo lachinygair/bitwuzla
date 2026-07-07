@@ -71,6 +71,7 @@ static const std::unordered_map<Option, bzla::option::Option>
         {Option::ADC_SAT_PROPAGATOR, bzla::option::Option::ADC_SAT_PROPAGATOR},
         {Option::WRITE_AIGER, bzla::option::Option::WRITE_AIGER},
         {Option::WRITE_CNF, bzla::option::Option::WRITE_CNF},
+        {Option::WRITE_CNF_MAP, bzla::option::Option::WRITE_CNF_MAP},
         {Option::SEED, bzla::option::Option::SEED},
         {Option::VERBOSITY, bzla::option::Option::VERBOSITY},
         {Option::TIME_LIMIT_PER, bzla::option::Option::TIME_LIMIT_PER},

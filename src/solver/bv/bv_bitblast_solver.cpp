@@ -23,6 +23,7 @@
 #include "sat/sat_solver_factory.h"
 #include "solver/bv/bv_interpolator.h"
 #include "solver/bv/bv_solver.h"
+#include "util/exceptions.h"
 
 namespace bzla::bv {
 
@@ -143,9 +144,14 @@ BvBitblastSolver::BvBitblastSolver(Env& env, SolverState& state)
       d_last_result(Result::UNKNOWN),
       d_opt_print_aig(!env.options().write_aiger().empty()
                       || !env.options().write_cnf().empty()),
+      d_opt_symbol_map(!env.options().write_cnf_map().empty()),
       d_produce_interpolants(env.options().produce_interpolants()),
       d_stats(env.statistics(), "solver::bv::bitblast::")
 {
+  if (d_opt_symbol_map && env.options().write_cnf().empty())
+  {
+    throw Error("option 'write-cnf-map' requires option 'write-cnf'");
+  }
   init_sat_solver();
 }
 
@@ -200,7 +206,14 @@ BvBitblastSolver::solve()
     }
     if (!d_env.options().write_cnf().empty())
     {
-      d_aig_printer.write_cnf(d_env.options().write_cnf());
+      if (d_opt_symbol_map)
+      {
+        // Catch constants discovered outside of register_assertion(), e.g.,
+        // via hint() or decision heuristics.
+        register_symbol_bits();
+      }
+      d_aig_printer.write_cnf(d_env.options().write_cnf(),
+                              d_env.options().write_cnf_map());
     }
   }
 
@@ -248,6 +261,10 @@ BvBitblastSolver::register_assertion(const Node& assertion,
     if (d_opt_print_aig)
     {
       d_aig_printer.add_output(d_bitblaster.bits(assertion)[0]);
+      if (d_opt_symbol_map)
+      {
+        register_symbol_bits();
+      }
     }
   }
 
@@ -316,8 +333,30 @@ BvBitblastSolver::unsat_core(std::vector<Node>& core) const
 }
 
 void
+BvBitblastSolver::push()
+{
+  if (d_opt_print_aig)
+  {
+    d_printer_snapshots.push_back({d_aig_printer.num_outputs(),
+                                   d_aig_printer.num_symbol_bits(),
+                                   d_aig_printer.num_duplicate_marks(),
+                                   d_num_registered_consts});
+  }
+}
+
+void
 BvBitblastSolver::pop()
 {
+  if (d_opt_print_aig)
+  {
+    // Synchronize AIG printer with the assertion stack so that written
+    // AIGER/CNF/map only reflect assertions that are still asserted.
+    assert(!d_printer_snapshots.empty());
+    const auto& snapshot = d_printer_snapshots.back();
+    d_aig_printer.truncate(snapshot[0], snapshot[1], snapshot[2]);
+    d_num_registered_consts = snapshot[3];
+    d_printer_snapshots.pop_back();
+  }
   if (d_produce_interpolants)
   {
     d_reset_sat = true;
@@ -418,6 +457,46 @@ BvBitblastSolver::register_distinct_n(const Node& node)
 #else
   (void) node;
 #endif
+}
+
+void
+BvBitblastSolver::register_symbol_bits()
+{
+  const auto& consts = d_bitblaster.get_consts();
+  for (size_t i = d_num_registered_consts, size = consts.size(); i < size;
+       ++i)
+  {
+    const Node& n = consts[i];
+    const auto symbol = n.symbol();
+    if (!symbol)
+    {
+      continue;
+    }
+    const Type& type = n.type();
+    const auto& bits = d_bitblaster.bits(n);
+    if (type.is_bool())
+    {
+      assert(bits.size() == 1);
+      d_aig_printer.add_symbol_bit(
+          symbol->get(), "Bool", std::nullopt, bits[0], n.id());
+    }
+    else if (type.is_bv())
+    {
+      uint64_t bv_size = type.bv_size();
+      assert(bits.size() == bv_size);
+      std::stringstream ss;
+      ss << "(_ BitVec " << bv_size << ")";
+      const std::string sort = ss.str();
+      for (uint64_t j = 0; j < bv_size; ++j)
+      {
+        // bits[0] is the most significant bit, bit index is given in
+        // SMT-LIB2 semantics (bit 0 is the least significant bit).
+        d_aig_printer.add_symbol_bit(
+            symbol->get(), sort, bv_size - 1 - j, bits[j], n.id());
+      }
+    }
+  }
+  d_num_registered_consts = consts.size();
 }
 
 void

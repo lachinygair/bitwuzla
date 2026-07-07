@@ -1,0 +1,686 @@
+[
+  {
+    "cnf_var": 352,
+    "index": 0,
+    "name": "count_sent_packets_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_packets_0"
+  },
+  {
+    "cnf_var": 355,
+    "index": 1,
+    "name": "count_sent_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_from_replica_0"
+  },
+  {
+    "cnf_var": 358,
+    "index": 2,
+    "name": "count_sent_from_client_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_from_client_0"
+  },
+  {
+    "cnf_var": 360,
+    "index": 3,
+    "name": "count_sent_2a_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_2a_0"
+  },
+  {
+    "cnf_var": 364,
+    "index": 4,
+    "name": "count_sent_2b_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_2b_0"
+  },
+  {
+    "cnf_var": 367,
+    "index": 5,
+    "name": "count_invalid_2a_ballots_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_2a_ballots_0"
+  },
+  {
+    "cnf_var": 370,
+    "index": 6,
+    "name": "count_invalid_2a_proposer_ids_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_2a_proposer_ids_0"
+  },
+  {
+    "cnf_var": 373,
+    "index": 7,
+    "name": "count_negative_2a_seqnos_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_negative_2a_seqnos_0"
+  },
+  {
+    "cnf_var": 375,
+    "index": 8,
+    "name": "count_negative_2a_opn_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_negative_2a_opn_0"
+  },
+  {
+    "cnf_var": 379,
+    "index": 9,
+    "name": "count_negative_2b_opn_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_negative_2b_opn_0"
+  },
+  {
+    "cnf_var": 382,
+    "index": 10,
+    "name": "count_2a_sender_ballot_mismatches_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_2a_sender_ballot_mismatches_0"
+  },
+  {
+    "cnf_var": 386,
+    "index": 11,
+    "name": "count_2a_primary_state_violations_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_2a_primary_state_violations_0"
+  },
+  {
+    "cnf_var": 388,
+    "index": 12,
+    "name": "count_unmatched_2b_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_unmatched_2b_0"
+  },
+  {
+    "cnf_var": 389,
+    "index": 13,
+    "name": "count_matched_2b_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_matched_2b_0"
+  },
+  {
+    "cnf_var": 393,
+    "index": 14,
+    "name": "count_2b_primary_state_violations_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_2b_primary_state_violations_0"
+  },
+  {
+    "cnf_var": 394,
+    "index": 15,
+    "name": "count_chosen_quorum_conflicts_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_chosen_quorum_conflicts_0"
+  },
+  {
+    "cnf_var": 395,
+    "index": 16,
+    "name": "count_received_1b_entries_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_received_1b_entries_0"
+  },
+  {
+    "cnf_var": 397,
+    "index": 17,
+    "name": "count_received_1b_bad_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_received_1b_bad_0"
+  },
+  {
+    "cnf_var": 399,
+    "index": 18,
+    "name": "count_votes_has_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_votes_has_0"
+  },
+  {
+    "cnf_var": 407,
+    "index": 19,
+    "name": "count_votes_has_1",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_votes_has_1"
+  },
+  {
+    "cnf_var": 411,
+    "index": 20,
+    "name": "count_votes_has_2",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_votes_has_2"
+  },
+  {
+    "cnf_var": 414,
+    "index": 21,
+    "name": "count_votes_without_2a_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_votes_without_2a_0"
+  },
+  {
+    "cnf_var": 423,
+    "index": 22,
+    "name": "count_votes_without_2a_1",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_votes_without_2a_1"
+  },
+  {
+    "cnf_var": 428,
+    "index": 23,
+    "name": "count_votes_without_2a_2",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_votes_without_2a_2"
+  },
+  {
+    "cnf_var": 430,
+    "index": 24,
+    "name": "count_2a_without_client_request_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_2a_without_client_request_0"
+  },
+  {
+    "cnf_var": 433,
+    "index": 25,
+    "name": "count_reply_without_quorum_evidence_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_reply_without_quorum_evidence_0"
+  },
+  {
+    "cnf_var": 435,
+    "index": 26,
+    "name": "count_heartbeat_ops_lag_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_heartbeat_ops_lag_0"
+  },
+  {
+    "cnf_var": 436,
+    "index": 27,
+    "name": "count_reply_cache_entries_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_reply_cache_entries_0"
+  },
+  {
+    "cnf_var": 438,
+    "index": 28,
+    "name": "count_reply_cache_open_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_reply_cache_open_0"
+  },
+  {
+    "cnf_var": 440,
+    "index": 29,
+    "name": "count_proposer_state_0_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_proposer_state_0_0"
+  },
+  {
+    "cnf_var": 442,
+    "index": 30,
+    "name": "count_proposer_state_1_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_proposer_state_1_0"
+  },
+  {
+    "cnf_var": 445,
+    "index": 31,
+    "name": "count_proposer_state_2_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_proposer_state_2_0"
+  },
+  {
+    "cnf_var": 449,
+    "index": 32,
+    "name": "count_proposer_state_other_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_proposer_state_other_0"
+  },
+  {
+    "cnf_var": 450,
+    "index": 33,
+    "name": "count_executor_next_op_known_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_executor_next_op_known_0"
+  },
+  {
+    "cnf_var": 453,
+    "index": 34,
+    "name": "count_invalid_proposer_max_ballots_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_proposer_max_ballots_0"
+  },
+  {
+    "cnf_var": 456,
+    "index": 35,
+    "name": "count_invalid_acceptor_max_ballots_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_acceptor_max_ballots_0"
+  },
+  {
+    "cnf_var": 459,
+    "index": 36,
+    "name": "count_invalid_learner_max_ballots_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_learner_max_ballots_0"
+  },
+  {
+    "cnf_var": 463,
+    "index": 37,
+    "name": "count_invalid_executor_next_op_ballots_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_executor_next_op_ballots_0"
+  },
+  {
+    "cnf_var": 466,
+    "index": 38,
+    "name": "count_batches_len_zero_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_batches_len_zero_0"
+  },
+  {
+    "cnf_var": 468,
+    "index": 39,
+    "name": "count_batches_len_positive_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_batches_len_positive_0"
+  },
+  {
+    "cnf_var": 471,
+    "index": 40,
+    "name": "count_batches_len_over_cap_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_batches_len_over_cap_0"
+  },
+  {
+    "cnf_var": 505,
+    "index": 41,
+    "name": "count_violated_translated_atoms_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_violated_translated_atoms_0"
+  },
+  {
+    "cnf_var": 561,
+    "index": 42,
+    "name": "count_violated_translated_atoms_1",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_violated_translated_atoms_1"
+  },
+  {
+    "cnf_var": 597,
+    "index": 43,
+    "name": "count_violated_translated_atoms_2",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_violated_translated_atoms_2"
+  },
+  {
+    "cnf_var": 631,
+    "index": 44,
+    "name": "count_violated_translated_atoms_3",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_violated_translated_atoms_3"
+  },
+  {
+    "cnf_var": 655,
+    "index": 45,
+    "name": "count_violated_translated_atoms_4",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_violated_translated_atoms_4"
+  },
+  {
+    "cnf_var": 658,
+    "index": 46,
+    "name": "has_any_translated_safety_violation",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_any_translated_safety_violation"
+  },
+  {
+    "cnf_var": 660,
+    "index": 47,
+    "name": "has_invalid_2a_ballot",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_invalid_2a_ballot"
+  },
+  {
+    "cnf_var": 662,
+    "index": 48,
+    "name": "has_2a_sender_mismatch",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_2a_sender_mismatch"
+  },
+  {
+    "cnf_var": 664,
+    "index": 49,
+    "name": "has_2a_primary_state_violation",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_2a_primary_state_violation"
+  },
+  {
+    "cnf_var": 666,
+    "index": 50,
+    "name": "has_unmatched_2b",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_unmatched_2b"
+  },
+  {
+    "cnf_var": 668,
+    "index": 51,
+    "name": "has_2b_primary_state_violation",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_2b_primary_state_violation"
+  },
+  {
+    "cnf_var": 669,
+    "index": 52,
+    "name": "has_chosen_quorum_conflict",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_chosen_quorum_conflict"
+  },
+  {
+    "cnf_var": 670,
+    "index": 53,
+    "name": "has_phase2_mix",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_phase2_mix"
+  },
+  {
+    "cnf_var": 671,
+    "index": 54,
+    "name": "has_vote_without_2a",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_vote_without_2a"
+  },
+  {
+    "cnf_var": 672,
+    "index": 55,
+    "name": "has_2a_without_client_request",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_2a_without_client_request"
+  },
+  {
+    "cnf_var": 675,
+    "index": 56,
+    "name": "has_reply_without_quorum_evidence",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_reply_without_quorum_evidence"
+  },
+  {
+    "cnf_var": 676,
+    "index": 57,
+    "name": "has_received_1b_bad",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_received_1b_bad"
+  },
+  {
+    "cnf_var": 679,
+    "index": 58,
+    "name": "has_heartbeat_ops_lag",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_heartbeat_ops_lag"
+  },
+  {
+    "cnf_var": 680,
+    "index": 59,
+    "name": "has_reply_cache_open",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_has_reply_cache_open"
+  },
+  {
+    "cnf_var": 683,
+    "index": 60,
+    "name": "count_sent_invalid_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_invalid_messages_0"
+  },
+  {
+    "cnf_var": 686,
+    "index": 61,
+    "name": "count_sent_invalid_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_invalid_from_replica_0"
+  },
+  {
+    "cnf_var": 689,
+    "index": 62,
+    "name": "count_sent_request_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_request_messages_0"
+  },
+  {
+    "cnf_var": 692,
+    "index": 63,
+    "name": "count_sent_request_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_request_from_replica_0"
+  },
+  {
+    "cnf_var": 696,
+    "index": 64,
+    "name": "count_sent_1a_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_1a_messages_0"
+  },
+  {
+    "cnf_var": 699,
+    "index": 65,
+    "name": "count_sent_1a_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_1a_from_replica_0"
+  },
+  {
+    "cnf_var": 701,
+    "index": 66,
+    "name": "count_sent_1b_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_1b_messages_0"
+  },
+  {
+    "cnf_var": 705,
+    "index": 67,
+    "name": "count_sent_1b_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_1b_from_replica_0"
+  },
+  {
+    "cnf_var": 707,
+    "index": 68,
+    "name": "count_sent_2a_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_2a_messages_0"
+  },
+  {
+    "cnf_var": 710,
+    "index": 69,
+    "name": "count_sent_2a_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_2a_from_replica_0"
+  },
+  {
+    "cnf_var": 713,
+    "index": 70,
+    "name": "count_sent_2b_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_2b_messages_0"
+  },
+  {
+    "cnf_var": 715,
+    "index": 71,
+    "name": "count_sent_2b_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_2b_from_replica_0"
+  },
+  {
+    "cnf_var": 718,
+    "index": 72,
+    "name": "count_sent_heartbeat_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_heartbeat_messages_0"
+  },
+  {
+    "cnf_var": 720,
+    "index": 73,
+    "name": "count_sent_heartbeat_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_heartbeat_from_replica_0"
+  },
+  {
+    "cnf_var": 724,
+    "index": 74,
+    "name": "count_sent_reply_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_reply_messages_0"
+  },
+  {
+    "cnf_var": 726,
+    "index": 75,
+    "name": "count_sent_reply_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_reply_from_replica_0"
+  },
+  {
+    "cnf_var": 729,
+    "index": 76,
+    "name": "count_sent_app_state_request_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_app_state_request_messages_0"
+  },
+  {
+    "cnf_var": 733,
+    "index": 77,
+    "name": "count_sent_app_state_request_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_app_state_request_from_replica_0"
+  },
+  {
+    "cnf_var": 736,
+    "index": 78,
+    "name": "count_sent_app_state_supply_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_app_state_supply_messages_0"
+  },
+  {
+    "cnf_var": 738,
+    "index": 79,
+    "name": "count_sent_app_state_supply_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_app_state_supply_from_replica_0"
+  },
+  {
+    "cnf_var": 742,
+    "index": 80,
+    "name": "count_sent_starting_phase2_messages_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_starting_phase2_messages_0"
+  },
+  {
+    "cnf_var": 745,
+    "index": 81,
+    "name": "count_sent_starting_phase2_from_replica_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_sent_starting_phase2_from_replica_0"
+  },
+  {
+    "cnf_var": 749,
+    "index": 82,
+    "name": "count_invalid_ballots_1a_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_ballots_1a_0"
+  },
+  {
+    "cnf_var": 752,
+    "index": 83,
+    "name": "count_invalid_ballots_1b_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_ballots_1b_0"
+  },
+  {
+    "cnf_var": 754,
+    "index": 84,
+    "name": "count_invalid_ballots_2a_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_ballots_2a_0"
+  },
+  {
+    "cnf_var": 759,
+    "index": 85,
+    "name": "count_invalid_ballots_2b_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_ballots_2b_0"
+  },
+  {
+    "cnf_var": 767,
+    "index": 86,
+    "name": "count_invalid_ballots_heartbeat_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_ballots_heartbeat_0"
+  },
+  {
+    "cnf_var": 774,
+    "index": 87,
+    "name": "count_invalid_ballots_app_state_request_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_ballots_app_state_request_0"
+  },
+  {
+    "cnf_var": 783,
+    "index": 88,
+    "name": "count_invalid_ballots_app_state_supply_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_ballots_app_state_supply_0"
+  },
+  {
+    "cnf_var": 786,
+    "index": 89,
+    "name": "count_invalid_ballots_starting_phase2_0",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_count_invalid_ballots_starting_phase2_0"
+  },
+  {
+    "cnf_var": 788,
+    "index": 90,
+    "name": "violates_RSL_TopLevelConstantsInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_TopLevelConstantsInv"
+  },
+  {
+    "cnf_var": 789,
+    "index": 91,
+    "name": "violates_RSL_ConstantsStepInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_ConstantsStepInv"
+  },
+  {
+    "cnf_var": 791,
+    "index": 92,
+    "name": "violates_RSL_ReplyCacheClosedInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_ReplyCacheClosedInv"
+  },
+  {
+    "cnf_var": 792,
+    "index": 93,
+    "name": "violates_RSL_MaxBallotISent1aShapeInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_MaxBallotISent1aShapeInv"
+  },
+  {
+    "cnf_var": 793,
+    "index": 94,
+    "name": "violates_RSL_VotePrecedesMaxBalInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_VotePrecedesMaxBalInv"
+  },
+  {
+    "cnf_var": 795,
+    "index": 95,
+    "name": "violates_RSL_Message1aLeqMaxBallotSenderSent1aInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_Message1aLeqMaxBallotSenderSent1aInv"
+  },
+  {
+    "cnf_var": 797,
+    "index": 96,
+    "name": "violates_RSL_Message2aLeqMaxBallotSenderSent1aInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_Message2aLeqMaxBallotSenderSent1aInv"
+  },
+  {
+    "cnf_var": 798,
+    "index": 97,
+    "name": "violates_RSL_MaxBalLeqMaxBallotPrimarySent1aInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_MaxBalLeqMaxBallotPrimarySent1aInv"
+  },
+  {
+    "cnf_var": 800,
+    "index": 98,
+    "name": "violates_RSL_Message2aShowsPrimaryReachedState2Inv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_Message2aShowsPrimaryReachedState2Inv"
+  },
+  {
+    "cnf_var": 802,
+    "index": 99,
+    "name": "violates_RSL_Message2bShowsPrimaryReachedState2Inv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_Message2bShowsPrimaryReachedState2Inv"
+  },
+  {
+    "cnf_var": 803,
+    "index": 100,
+    "name": "violates_RSL_LearnerExecutorPrimaryStateInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_LearnerExecutorPrimaryStateInv"
+  },
+  {
+    "cnf_var": 805,
+    "index": 101,
+    "name": "violates_RSL_MessageStartingPhase2LeqMaxBallotSenderSent1aInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_MessageStartingPhase2LeqMaxBallotSenderSent1aInv"
+  },
+  {
+    "cnf_var": 807,
+    "index": 102,
+    "name": "violates_RSL_Received1bPacketsAreFromMaxBallotISent1aInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_Received1bPacketsAreFromMaxBallotISent1aInv"
+  },
+  {
+    "cnf_var": 809,
+    "index": 103,
+    "name": "violates_RSL_HeartbeatMessagesReflectOpsCompleteInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_HeartbeatMessagesReflectOpsCompleteInv"
+  },
+  {
+    "cnf_var": 810,
+    "index": 104,
+    "name": "violates_RSL_LastCheckpointedOperationSizeInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_LastCheckpointedOperationSizeInv"
+  },
+  {
+    "cnf_var": 812,
+    "index": 105,
+    "name": "violates_RSL_LastCheckpointedOperationReflectsOpsCompleteInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_LastCheckpointedOperationReflectsOpsCompleteInv"
+  },
+  {
+    "cnf_var": 814,
+    "index": 106,
+    "name": "violates_RSL_Message2aHasValidBallotInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_Message2aHasValidBallotInv"
+  },
+  {
+    "cnf_var": 816,
+    "index": 107,
+    "name": "violates_RSL_Message2bHasCorresponding2aInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_Message2bHasCorresponding2aInv"
+  },
+  {
+    "cnf_var": 817,
+    "index": 108,
+    "name": "violates_RSL_VoteWithOpnImplies2aSentInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_VoteWithOpnImplies2aSentInv"
+  },
+  {
+    "cnf_var": 819,
+    "index": 109,
+    "name": "violates_RSL_Message2aImplicationsForProposerStateInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_Message2aImplicationsForProposerStateInv"
+  },
+  {
+    "cnf_var": 820,
+    "index": 110,
+    "name": "violates_RSL_ChosenQuorumsMatchInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_ChosenQuorumsMatchInv"
+  },
+  {
+    "cnf_var": 822,
+    "index": 111,
+    "name": "violates_RSL_2aRequestsHaveClientRequestInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_2aRequestsHaveClientRequestInv"
+  },
+  {
+    "cnf_var": 824,
+    "index": 112,
+    "name": "violates_RSL_ReplyPacketsAllowedInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_ReplyPacketsAllowedInv"
+  },
+  {
+    "cnf_var": 825,
+    "index": 113,
+    "name": "violates_RSL_RefinementAuxStateInv",
+    "z3_name": "fixture_rsl_message2a_valid_ballot_sf_violates_RSL_RefinementAuxStateInv"
+  }
+]

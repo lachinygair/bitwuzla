@@ -1,0 +1,77 @@
+{
+  "atoms": [
+    "DelegationMessagesCarryNoEmptyValues"
+  ],
+  "auto_dafny_bridge_current_cnf": {
+    "dimacs_sha256": "5b8fe97b40e0a26fff45a690ecc5de9b7a824974082a3751c28145a3ae4fba69",
+    "nclauses": 816,
+    "note_zh": "这是当前自动 bridge 的参考输出，不是手写 golden。未来 translator 改进后可以变化，但语义必须仍与 handwritten case 对齐。",
+    "nvars": 222,
+    "projection_width": 75
+  },
+  "bounds": {
+    "num_clients": 0,
+    "num_hosts": 1,
+    "num_keys": 1,
+    "num_packets": 1,
+    "num_values": 1,
+    "seq_bits": 2
+  },
+  "builder": {
+    "auto": "evaluation.protocols.dafny2smt.sht.finite_cnf.build_auto_atom_cnf",
+    "handwritten": "evaluation.protocols.invariant.sht.code.small_bound_cnf.finite_cnf.FiniteSHT"
+  },
+  "files": {
+    "analysis": "analysis/atom_analysis.json",
+    "auto_dafny_cnf": "cnf/auto_dafny_bridge.current.cnf",
+    "auto_dafny_smt2": "smt/auto_dafny_bridge.current.smt2",
+    "auto_dafny_var_ids": "metadata/auto_dafny_bridge_var_ids.json",
+    "dafny_invariant": "dafny/invariant.dfy",
+    "handwritten_cnf": "cnf/handwritten.cnf",
+    "handwritten_smt2": "smt/handwritten_query.smt2",
+    "handwritten_var_ids": "metadata/handwritten_var_ids.json",
+    "shape_features": "metadata/shape_features.json",
+    "translation_audit": "metadata/translation_audit.json"
+  },
+  "format": "dafny2smt-cnf-regression-case-v1",
+  "handwritten_cnf": {
+    "dimacs_sha256": "0ae9d10a35962f2e7bb3d72c2cb89ef319f6d948631ee126caef12e956250a8d",
+    "nclauses": 816,
+    "nvars": 222,
+    "projection_width": 75
+  },
+  "label": "fixture_sht_delegation_no_empty_values",
+  "note_zh": "自包含 Dafny-to-CNF 回归 fixture：包含相关 Dafny、插件 analysis tree、SMT-LIB 查询、手写 finite-CNF golden、当前自动 bridge CNF 参考输出和 shape/projection 元数据。",
+  "original_sources": [
+    {
+      "fixture": "sht_delegation_no_empty_values/dafny/original_sources/StateSafety.i.dfy",
+      "sha256": "3c8d078fcaa6c683aaae2469b15f9b1bd09c4cbefb10fec87b38b117f5911682",
+      "source": "protocols/ironfleet_rsl_stepinv_exp/src/Dafny/Distributed/Protocol/SHT/RefinementProof/StateSafety.i.dfy"
+    },
+    {
+      "fixture": "sht_delegation_no_empty_values/dafny/original_sources/Message.i.dfy",
+      "sha256": "ccda691ab77e5a2152d4cce4d964a87f338e8bdb139da85de6b3a13deb09a0c7",
+      "source": "protocols/ironfleet_rsl_stepinv_exp/src/Dafny/Distributed/Protocol/SHT/Message.i.dfy"
+    },
+    {
+      "fixture": "sht_delegation_no_empty_values/dafny/original_sources/Host.i.dfy",
+      "sha256": "2562a74e46a7bc06a57ab773deef9524017297b9f511f83b9a924f4058eb2928",
+      "source": "protocols/ironfleet_rsl_stepinv_exp/src/Dafny/Distributed/Protocol/SHT/Host.i.dfy"
+    }
+  ],
+  "partition": "any",
+  "protocol": "sht",
+  "sha256": {
+    "analysis": "3047b4c2b9f2c6926c1178654563c70ecd85e8d36fdacdff7e3392108a1f3d60",
+    "auto_dafny_cnf": "5b8fe97b40e0a26fff45a690ecc5de9b7a824974082a3751c28145a3ae4fba69",
+    "auto_dafny_smt2": "a2e04d28afbd8e9faff9c612dfb7d7ed6a46c9b1492f3ed3b96609ddc939ae52",
+    "auto_dafny_var_ids": "4dd11ba2b66d8b9c3441911e6acb9218106ff066c66dd2f138b67daee7472346",
+    "dafny_invariant": "d63d0e4e86d14b4661024792a5dd28c8af618416a91b3fbd5eb6afa6b309c40a",
+    "handwritten_cnf": "0ae9d10a35962f2e7bb3d72c2cb89ef319f6d948631ee126caef12e956250a8d",
+    "handwritten_smt2": "b924c4b0992c6c8b270897d6c8f64f14383309fdcababf0ad7a4aa9434e4a0f2",
+    "handwritten_var_ids": "81b9df7135cbd85e6b9597ccd27df4ef41ef39f3a48c668b61533e8679c2f1f4",
+    "shape_features": "a610cecff9c3957c6f3fb0ac6ec8564ba8ddb07dcbf053247b7b007e7a7adde2",
+    "translation_audit": "23f339157197e166084ac3772e7224246b9586dde79c2f3e013dac7704f23e18"
+  },
+  "source_mode": "plugin"
+}

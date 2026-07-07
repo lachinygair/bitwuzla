@@ -1,0 +1,215 @@
+{
+  "Definitions": [
+    {
+      "BodyExpression": "forall p :: p in ps.environment.sentPackets && p.src in ps.constants.config.replica_ids && p.msg.RslMessage_2a? ==> p.msg.bal_2a.seqno >= 0 && 0 <= p.msg.bal_2a.proposer_id < |ps.constants.config.replica_ids|",
+      "BodyExpressionTree": {
+        "Binders": [
+          {
+            "BindingId": "p",
+            "Name": "p",
+            "ResolvedType": "RslPacket",
+            "Type": "RslPacket"
+          }
+        ],
+        "Children": [
+          {
+            "Children": [
+              {
+                "Children": [
+                  {
+                    "Kind": "MemberSelect",
+                    "Member": "seqno",
+                    "Receiver": {
+                      "Kind": "MemberSelect",
+                      "Member": "bal_2a",
+                      "Receiver": {
+                        "Kind": "MemberSelect",
+                        "Member": "msg",
+                        "Receiver": {
+                          "BindingId": "p",
+                          "DafnyType": "RslPacket",
+                          "Kind": "Name",
+                          "Name": "p",
+                          "ResolvedType": "RslPacket"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "Kind": "IntLiteral",
+                    "Value": 0
+                  }
+                ],
+                "Kind": "Binary",
+                "Op": "Ge"
+              },
+              {
+                "Children": [
+                  {
+                    "Kind": "IntLiteral",
+                    "Value": 0
+                  },
+                  {
+                    "Kind": "MemberSelect",
+                    "Member": "proposer_id",
+                    "Receiver": {
+                      "Kind": "MemberSelect",
+                      "Member": "bal_2a",
+                      "Receiver": {
+                        "Kind": "MemberSelect",
+                        "Member": "msg",
+                        "Receiver": {
+                          "BindingId": "p",
+                          "DafnyType": "RslPacket",
+                          "Kind": "Name",
+                          "Name": "p",
+                          "ResolvedType": "RslPacket"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "Kind": "Binary",
+                "Op": "Le"
+              },
+              {
+                "Children": [
+                  {
+                    "Kind": "MemberSelect",
+                    "Member": "proposer_id",
+                    "Receiver": {
+                      "Kind": "MemberSelect",
+                      "Member": "bal_2a",
+                      "Receiver": {
+                        "Kind": "MemberSelect",
+                        "Member": "msg",
+                        "Receiver": {
+                          "BindingId": "p",
+                          "DafnyType": "RslPacket",
+                          "Kind": "Name",
+                          "Name": "p",
+                          "ResolvedType": "RslPacket"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "ArgNodes": [
+                      {
+                        "DafnyType": "RslState",
+                        "Kind": "Name",
+                        "Name": "ps",
+                        "ResolvedType": "RslState"
+                      }
+                    ],
+                    "Args": [
+                      ""
+                    ],
+                    "Kind": "Call",
+                    "Name": "NumReplicas"
+                  }
+                ],
+                "Kind": "Binary",
+                "Op": "Lt"
+              }
+            ],
+            "Kind": "And"
+          }
+        ],
+        "Condition": {
+          "Children": [
+            {
+              "Children": [
+                {
+                  "BindingId": "p",
+                  "DafnyType": "RslPacket",
+                  "Kind": "Name",
+                  "Name": "p",
+                  "ResolvedType": "RslPacket"
+                },
+                {
+                  "Kind": "MemberSelect",
+                  "Member": "sentPackets",
+                  "Receiver": {
+                    "Kind": "MemberSelect",
+                    "Member": "environment",
+                    "Receiver": {
+                      "DafnyType": "RslState",
+                      "Kind": "Name",
+                      "Name": "ps",
+                      "ResolvedType": "RslState"
+                    }
+                  }
+                }
+              ],
+              "Kind": "Binary",
+              "Op": "In"
+            },
+            {
+              "Children": [
+                {
+                  "Kind": "MemberSelect",
+                  "Member": "src",
+                  "Receiver": {
+                    "BindingId": "p",
+                    "DafnyType": "RslPacket",
+                    "Kind": "Name",
+                    "Name": "p",
+                    "ResolvedType": "RslPacket"
+                  }
+                },
+                {
+                  "Kind": "MemberSelect",
+                  "Member": "replica_ids",
+                  "Receiver": {
+                    "Kind": "MemberSelect",
+                    "Member": "config",
+                    "Receiver": {
+                      "Kind": "MemberSelect",
+                      "Member": "constants",
+                      "Receiver": {
+                        "DafnyType": "RslState",
+                        "Kind": "Name",
+                        "Name": "ps",
+                        "ResolvedType": "RslState"
+                      }
+                    }
+                  }
+                }
+              ],
+              "Kind": "Binary",
+              "Op": "In"
+            },
+            {
+              "Constructor": "RslMessage_2a",
+              "Datatype": "RslMessage",
+              "Kind": "DatatypeTester",
+              "Receiver": {
+                "Kind": "MemberSelect",
+                "Member": "msg",
+                "Receiver": {
+                  "BindingId": "p",
+                  "DafnyType": "RslPacket",
+                  "Kind": "Name",
+                  "Name": "p",
+                  "ResolvedType": "RslPacket"
+                }
+              }
+            }
+          ],
+          "Kind": "And"
+        },
+        "Kind": "Forall"
+      },
+      "DeclarationId": "RSL.Agent.RSL_Message2aHasValidBallotInv",
+      "FullyQualifiedName": "RSL.Agent.RSL_Message2aHasValidBallotInv",
+      "HasBody": true,
+      "Kind": "Predicate",
+      "Name": "RSL_Message2aHasValidBallotInv",
+      "Parameters": [],
+      "ReturnTypes": [
+        "bool"
+      ]
+    }
+  ]
+}

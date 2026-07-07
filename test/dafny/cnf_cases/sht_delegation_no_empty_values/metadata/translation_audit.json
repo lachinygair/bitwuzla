@@ -1,0 +1,15 @@
+[
+  {
+    "atom": "DelegationMessagesCarryNoEmptyValues",
+    "cnf_compatible": true,
+    "definition_closure": "[\"SHT.Agent.DelegationMessagesCarryNoEmptyValues\"]",
+    "definition_closure_hash": "9110b804370593ca068eabe22ea7e72fce4a328c34b9cd91ce736ba6b669a7d1",
+    "equivalence": "unsat",
+    "equivalent": true,
+    "error": "",
+    "expanded_helpers": "[]",
+    "source_kind": "real_tree",
+    "source_mode": "plugin",
+    "translated": true
+  }
+]

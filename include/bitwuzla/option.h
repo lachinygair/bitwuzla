@@ -220,6 +220,31 @@ enum ENUM(Option)
    *    [**default:** ""]
    */
   EVALUE(WRITE_CNF),
+  /*!
+   * **Print map from named Bool/BV constants to DIMACS literals.**
+   *
+   * Writes a JSON file (format `bitwuzla-cnf-map-v1`) that maps each named
+   * Bool/bit-vector constant of the bit-vector abstraction to its literal
+   * in the final DIMACS file written via ::BITWUZLA_OPT_WRITE_CNF.
+   * Bit-vector constants are mapped bit-wise, where bit index 0 denotes the
+   * least significant bit. Constants that were eliminated during
+   * preprocessing do not occur in the map; constants whose bits are not
+   * encoded in the final CNF are reported with status `not_encoded`.
+   *
+   * Expects a filename (as string) as the configuration value.
+   * A configuration value representing the empty string disables the option.
+   *
+   * @note Requires ::BITWUZLA_OPT_WRITE_CNF to be set. Incremental queries
+   *       to the SAT solver will overwrite the file with the map for the
+   *       latest CNF. CNF and map reflect the assertion stack at the time
+   *       of the query; constants that only occurred in popped scopes may
+   *       be reported with status `not_encoded`.
+   *
+   * *Values:*
+   *  - A string denoting the filename the symbol map is written to.
+   *    [**default:** ""]
+   */
+  EVALUE(WRITE_CNF_MAP),
 
 /* ---------------- BV: Prop Engine Options (Expert) ---------------------- */
 

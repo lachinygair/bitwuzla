@@ -1,0 +1,452 @@
+[
+  {
+    "cnf_var": 33,
+    "index": 0,
+    "name": "count_network_packets_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_network_packets_0"
+  },
+  {
+    "cnf_var": 35,
+    "index": 1,
+    "name": "count_single_packets_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_single_packets_0"
+  },
+  {
+    "cnf_var": 38,
+    "index": 2,
+    "name": "count_delegate_packets_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_delegate_packets_0"
+  },
+  {
+    "cnf_var": 41,
+    "index": 3,
+    "name": "count_ack_packets_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_ack_packets_0"
+  },
+  {
+    "cnf_var": 44,
+    "index": 4,
+    "name": "count_invalid_packets_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_invalid_packets_0"
+  },
+  {
+    "cnf_var": 47,
+    "index": 5,
+    "name": "count_packets_from_client_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_packets_from_client_0"
+  },
+  {
+    "cnf_var": 50,
+    "index": 6,
+    "name": "count_packets_to_client_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_packets_to_client_0"
+  },
+  {
+    "cnf_var": 54,
+    "index": 7,
+    "name": "count_negative_single_seqnos_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_negative_single_seqnos_0"
+  },
+  {
+    "cnf_var": 58,
+    "index": 8,
+    "name": "count_zero_single_seqnos_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_zero_single_seqnos_0"
+  },
+  {
+    "cnf_var": 61,
+    "index": 9,
+    "name": "count_positive_single_seqnos_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_positive_single_seqnos_0"
+  },
+  {
+    "cnf_var": 63,
+    "index": 10,
+    "name": "count_unknown_delegation_owners_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_unknown_delegation_owners_0"
+  },
+  {
+    "cnf_var": 64,
+    "index": 11,
+    "name": "count_host_table_entries_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_host_table_entries_0"
+  },
+  {
+    "cnf_var": 66,
+    "index": 12,
+    "name": "count_host_table_empty_values_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_host_table_empty_values_0"
+  },
+  {
+    "cnf_var": 69,
+    "index": 13,
+    "name": "count_host_claimed_keys_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_host_claimed_keys_0"
+  },
+  {
+    "cnf_var": 70,
+    "index": 14,
+    "name": "count_host_unowned_table_entries_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_host_unowned_table_entries_0"
+  },
+  {
+    "cnf_var": 72,
+    "index": 15,
+    "name": "count_buffered_packets_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_buffered_packets_0"
+  },
+  {
+    "cnf_var": 74,
+    "index": 16,
+    "name": "count_buffered_delegate_packets_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_buffered_delegate_packets_0"
+  },
+  {
+    "cnf_var": 76,
+    "index": 17,
+    "name": "count_buffered_packets_missing_network_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_buffered_packets_missing_network_0"
+  },
+  {
+    "cnf_var": 78,
+    "index": 18,
+    "name": "count_buffered_packets_wrong_dst_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_buffered_packets_wrong_dst_0"
+  },
+  {
+    "cnf_var": 80,
+    "index": 19,
+    "name": "count_misrouted_single_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_misrouted_single_messages_0"
+  },
+  {
+    "cnf_var": 83,
+    "index": 20,
+    "name": "count_delegate_entries_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_delegate_entries_0"
+  },
+  {
+    "cnf_var": 86,
+    "index": 21,
+    "name": "count_delegate_entries_in_range_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_delegate_entries_in_range_0"
+  },
+  {
+    "cnf_var": 88,
+    "index": 22,
+    "name": "count_delegate_unclaimed_entries_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_delegate_unclaimed_entries_0"
+  },
+  {
+    "cnf_var": 91,
+    "index": 23,
+    "name": "count_delegate_empty_values_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_delegate_empty_values_0"
+  },
+  {
+    "cnf_var": 93,
+    "index": 24,
+    "name": "count_sender_seqno_collisions_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_sender_seqno_collisions_0"
+  },
+  {
+    "cnf_var": 100,
+    "index": 25,
+    "name": "count_violated_translated_atoms_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_violated_translated_atoms_0"
+  },
+  {
+    "cnf_var": 116,
+    "index": 26,
+    "name": "count_violated_translated_atoms_1",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_violated_translated_atoms_1"
+  },
+  {
+    "cnf_var": 126,
+    "index": 27,
+    "name": "count_violated_translated_atoms_2",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_violated_translated_atoms_2"
+  },
+  {
+    "cnf_var": 133,
+    "index": 28,
+    "name": "count_violated_translated_atoms_3",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_violated_translated_atoms_3"
+  },
+  {
+    "cnf_var": 135,
+    "index": 29,
+    "name": "has_any_translated_safety_violation",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_any_translated_safety_violation"
+  },
+  {
+    "cnf_var": 136,
+    "index": 30,
+    "name": "has_delegation_owner_violation",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_delegation_owner_violation"
+  },
+  {
+    "cnf_var": 138,
+    "index": 31,
+    "name": "has_host_ownership_violation",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_host_ownership_violation"
+  },
+  {
+    "cnf_var": 139,
+    "index": 32,
+    "name": "has_host_empty_value_violation",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_host_empty_value_violation"
+  },
+  {
+    "cnf_var": 142,
+    "index": 33,
+    "name": "has_buffered_packet_violation",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_buffered_packet_violation"
+  },
+  {
+    "cnf_var": 144,
+    "index": 34,
+    "name": "has_buffered_missing_network",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_buffered_missing_network"
+  },
+  {
+    "cnf_var": 145,
+    "index": 35,
+    "name": "has_buffered_wrong_dst",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_buffered_wrong_dst"
+  },
+  {
+    "cnf_var": 147,
+    "index": 36,
+    "name": "has_misrouted_message_violation",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_misrouted_message_violation"
+  },
+  {
+    "cnf_var": 149,
+    "index": 37,
+    "name": "has_delegate_range_violation",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_delegate_range_violation"
+  },
+  {
+    "cnf_var": 152,
+    "index": 38,
+    "name": "has_delegate_empty_value_violation",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_delegate_empty_value_violation"
+  },
+  {
+    "cnf_var": 153,
+    "index": 39,
+    "name": "has_seqno_collision_violation",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_seqno_collision_violation"
+  },
+  {
+    "cnf_var": 155,
+    "index": 40,
+    "name": "count_payload_get_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_payload_get_messages_0"
+  },
+  {
+    "cnf_var": 158,
+    "index": 41,
+    "name": "count_payload_set_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_payload_set_messages_0"
+  },
+  {
+    "cnf_var": 161,
+    "index": 42,
+    "name": "count_payload_reply_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_payload_reply_messages_0"
+  },
+  {
+    "cnf_var": 164,
+    "index": 43,
+    "name": "count_payload_redirect_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_payload_redirect_messages_0"
+  },
+  {
+    "cnf_var": 167,
+    "index": 44,
+    "name": "count_payload_shard_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_payload_shard_messages_0"
+  },
+  {
+    "cnf_var": 170,
+    "index": 45,
+    "name": "count_payload_delegate_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_payload_delegate_messages_0"
+  },
+  {
+    "cnf_var": 172,
+    "index": 46,
+    "name": "count_key_0_direct_owners_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_direct_owners_0"
+  },
+  {
+    "cnf_var": 173,
+    "index": 47,
+    "name": "count_key_0_unknown_owners_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_unknown_owners_0"
+  },
+  {
+    "cnf_var": 174,
+    "index": 48,
+    "name": "count_key_0_table_entries_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_table_entries_0"
+  },
+  {
+    "cnf_var": 176,
+    "index": 49,
+    "name": "count_key_0_unowned_table_entries_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_unowned_table_entries_0"
+  },
+  {
+    "cnf_var": 178,
+    "index": 50,
+    "name": "count_key_0_get_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_get_messages_0"
+  },
+  {
+    "cnf_var": 181,
+    "index": 51,
+    "name": "count_key_0_set_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_set_messages_0"
+  },
+  {
+    "cnf_var": 184,
+    "index": 52,
+    "name": "count_key_0_reply_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_reply_messages_0"
+  },
+  {
+    "cnf_var": 187,
+    "index": 53,
+    "name": "count_key_0_redirect_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_redirect_messages_0"
+  },
+  {
+    "cnf_var": 190,
+    "index": 54,
+    "name": "count_key_0_delegate_range_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_delegate_range_messages_0"
+  },
+  {
+    "cnf_var": 193,
+    "index": 55,
+    "name": "count_key_0_shard_range_messages_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_key_0_shard_range_messages_0"
+  },
+  {
+    "cnf_var": 195,
+    "index": 56,
+    "name": "count_host_0_table_entries_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_host_0_table_entries_0"
+  },
+  {
+    "cnf_var": 196,
+    "index": 57,
+    "name": "count_host_0_claimed_keys_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_host_0_claimed_keys_0"
+  },
+  {
+    "cnf_var": 197,
+    "index": 58,
+    "name": "count_host_0_unknown_delegation_owners_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_host_0_unknown_delegation_owners_0"
+  },
+  {
+    "cnf_var": 198,
+    "index": 59,
+    "name": "count_host_0_unowned_table_entries_0",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_count_host_0_unowned_table_entries_0"
+  },
+  {
+    "cnf_var": 200,
+    "index": 60,
+    "name": "has_host_0_buffered_packet",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_host_0_buffered_packet"
+  },
+  {
+    "cnf_var": 201,
+    "index": 61,
+    "name": "has_host_0_buffered_delegate",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_host_0_buffered_delegate"
+  },
+  {
+    "cnf_var": 203,
+    "index": 62,
+    "name": "has_host_0_buffered_missing_network",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_host_0_buffered_missing_network"
+  },
+  {
+    "cnf_var": 205,
+    "index": 63,
+    "name": "has_host_0_buffered_wrong_dst",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_has_host_0_buffered_wrong_dst"
+  },
+  {
+    "cnf_var": 207,
+    "index": 64,
+    "name": "violates_MapComplete",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_MapComplete"
+  },
+  {
+    "cnf_var": 208,
+    "index": 65,
+    "name": "violates_InvConstants",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_InvConstants"
+  },
+  {
+    "cnf_var": 209,
+    "index": 66,
+    "name": "violates_AllDelegationsToKnownHosts",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_AllDelegationsToKnownHosts"
+  },
+  {
+    "cnf_var": 211,
+    "index": 67,
+    "name": "violates_HostsStoreOnlyOwnedKeys",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_HostsStoreOnlyOwnedKeys"
+  },
+  {
+    "cnf_var": 212,
+    "index": 68,
+    "name": "violates_BufferedPacketsInv",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_BufferedPacketsInv"
+  },
+  {
+    "cnf_var": 213,
+    "index": 69,
+    "name": "violates_DestinationsConsistent",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_DestinationsConsistent"
+  },
+  {
+    "cnf_var": 215,
+    "index": 70,
+    "name": "violates_NoHostsStoreEmptyValues",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_NoHostsStoreEmptyValues"
+  },
+  {
+    "cnf_var": 217,
+    "index": 71,
+    "name": "violates_DelegationMessagesCarryNoEmptyValues",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_DelegationMessagesCarryNoEmptyValues"
+  },
+  {
+    "cnf_var": 220,
+    "index": 72,
+    "name": "violates_DelegationMessagesCarryOnlyClaimedKeys",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_DelegationMessagesCarryOnlyClaimedKeys"
+  },
+  {
+    "cnf_var": 221,
+    "index": 73,
+    "name": "violates_PacketsHaveSaneHeaders",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_PacketsHaveSaneHeaders"
+  },
+  {
+    "cnf_var": 222,
+    "index": 74,
+    "name": "violates_PacketsHaveSenderUniqueSeqnos",
+    "z3_name": "fixture_sht_delegation_no_empty_values_sf_violates_PacketsHaveSenderUniqueSeqnos"
+  }
+]

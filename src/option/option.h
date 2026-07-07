@@ -38,8 +38,9 @@ enum class Option
   SAT_SOLVER,          // enum
   ADC_SAT_PROPAGATOR,  // bool
 
-  WRITE_AIGER,  // str
-  WRITE_CNF,    // str
+  WRITE_AIGER,    // str
+  WRITE_CNF,      // str
+  WRITE_CNF_MAP,  // str
 
   // BV: propagation-based local search engine
   PROP_NPROPS,                  // numeric
@@ -580,6 +581,7 @@ class Options
   OptionBool adc_sat_propagator;
   OptionStr write_aiger;
   OptionStr write_cnf;
+  OptionStr write_cnf_map;
   OptionNumeric rewrite_level;
 
   // BV: propagation-based local search engine

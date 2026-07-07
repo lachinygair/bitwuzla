@@ -1,0 +1,278 @@
+[
+  {
+    "cnf_var": 188,
+    "index": 0,
+    "name": "count_Prepare_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Prepare_0"
+  },
+  {
+    "cnf_var": 190,
+    "index": 1,
+    "name": "count_Prepare_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Prepare_1"
+  },
+  {
+    "cnf_var": 191,
+    "index": 2,
+    "name": "count_Prepare_2",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Prepare_2"
+  },
+  {
+    "cnf_var": 192,
+    "index": 3,
+    "name": "count_Prepare_3",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Prepare_3"
+  },
+  {
+    "cnf_var": 194,
+    "index": 4,
+    "name": "count_Promise_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Promise_0"
+  },
+  {
+    "cnf_var": 196,
+    "index": 5,
+    "name": "count_Promise_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Promise_1"
+  },
+  {
+    "cnf_var": 197,
+    "index": 6,
+    "name": "count_Promise_2",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Promise_2"
+  },
+  {
+    "cnf_var": 198,
+    "index": 7,
+    "name": "count_Promise_3",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Promise_3"
+  },
+  {
+    "cnf_var": 200,
+    "index": 8,
+    "name": "count_Propose_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Propose_0"
+  },
+  {
+    "cnf_var": 202,
+    "index": 9,
+    "name": "count_Propose_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Propose_1"
+  },
+  {
+    "cnf_var": 203,
+    "index": 10,
+    "name": "count_Propose_2",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Propose_2"
+  },
+  {
+    "cnf_var": 204,
+    "index": 11,
+    "name": "count_Propose_3",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Propose_3"
+  },
+  {
+    "cnf_var": 206,
+    "index": 12,
+    "name": "count_Accept_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Accept_0"
+  },
+  {
+    "cnf_var": 208,
+    "index": 13,
+    "name": "count_Accept_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Accept_1"
+  },
+  {
+    "cnf_var": 209,
+    "index": 14,
+    "name": "count_Accept_2",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Accept_2"
+  },
+  {
+    "cnf_var": 210,
+    "index": 15,
+    "name": "count_Accept_3",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Accept_3"
+  },
+  {
+    "cnf_var": 212,
+    "index": 16,
+    "name": "count_Preempt1_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Preempt1_0"
+  },
+  {
+    "cnf_var": 214,
+    "index": 17,
+    "name": "count_Preempt1_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Preempt1_1"
+  },
+  {
+    "cnf_var": 215,
+    "index": 18,
+    "name": "count_Preempt1_2",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Preempt1_2"
+  },
+  {
+    "cnf_var": 216,
+    "index": 19,
+    "name": "count_Preempt1_3",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Preempt1_3"
+  },
+  {
+    "cnf_var": 218,
+    "index": 20,
+    "name": "count_Preempt2_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Preempt2_0"
+  },
+  {
+    "cnf_var": 220,
+    "index": 21,
+    "name": "count_Preempt2_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Preempt2_1"
+  },
+  {
+    "cnf_var": 221,
+    "index": 22,
+    "name": "count_Preempt2_2",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Preempt2_2"
+  },
+  {
+    "cnf_var": 222,
+    "index": 23,
+    "name": "count_Preempt2_3",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_Preempt2_3"
+  },
+  {
+    "cnf_var": 225,
+    "index": 24,
+    "name": "count_PromiseSomeSnapshot_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_PromiseSomeSnapshot_0"
+  },
+  {
+    "cnf_var": 227,
+    "index": 25,
+    "name": "count_PromiseSomeSnapshot_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_PromiseSomeSnapshot_1"
+  },
+  {
+    "cnf_var": 228,
+    "index": 26,
+    "name": "count_PromiseSomeSnapshot_2",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_PromiseSomeSnapshot_2"
+  },
+  {
+    "cnf_var": 229,
+    "index": 27,
+    "name": "count_PromiseSomeSnapshot_3",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_PromiseSomeSnapshot_3"
+  },
+  {
+    "cnf_var": 231,
+    "index": 28,
+    "name": "count_LearnedHosts_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_LearnedHosts_0"
+  },
+  {
+    "cnf_var": 235,
+    "index": 29,
+    "name": "count_LearnedHosts_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_LearnedHosts_1"
+  },
+  {
+    "cnf_var": 241,
+    "index": 30,
+    "name": "count_LeaderHHVSome_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_LeaderHHVSome_0"
+  },
+  {
+    "cnf_var": 245,
+    "index": 31,
+    "name": "count_LeaderHHVSome_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_LeaderHHVSome_1"
+  },
+  {
+    "cnf_var": 255,
+    "index": 32,
+    "name": "count_ReceivedAcceptEntries_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_ReceivedAcceptEntries_0"
+  },
+  {
+    "cnf_var": 269,
+    "index": 33,
+    "name": "count_ReceivedAcceptEntries_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_ReceivedAcceptEntries_1"
+  },
+  {
+    "cnf_var": 276,
+    "index": 34,
+    "name": "count_ReceivedAcceptEntries_2",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_count_ReceivedAcceptEntries_2"
+  },
+  {
+    "cnf_var": 1696,
+    "index": 35,
+    "name": "distinct_evidence_ballots",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_distinct_evidence_ballots"
+  },
+  {
+    "cnf_var": 1913,
+    "index": 36,
+    "name": "distinct_evidence_values",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_distinct_evidence_values"
+  },
+  {
+    "cnf_var": 1914,
+    "index": 37,
+    "name": "two_quorum_like_accept_conflicts",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_two_quorum_like_accept_conflicts"
+  },
+  {
+    "cnf_var": 1915,
+    "index": 38,
+    "name": "has_promise_some_snapshot",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_has_promise_some_snapshot"
+  },
+  {
+    "cnf_var": 1917,
+    "index": 39,
+    "name": "has_matching_accept_propose_pair",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_has_matching_accept_propose_pair"
+  },
+  {
+    "cnf_var": 1919,
+    "index": 40,
+    "name": "all_accepts_have_matching_propose",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_all_accepts_have_matching_propose"
+  },
+  {
+    "cnf_var": 1934,
+    "index": 41,
+    "name": "promise_snapshot_has_sent_accept",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_promise_snapshot_has_sent_accept"
+  },
+  {
+    "cnf_var": 1939,
+    "index": 42,
+    "name": "accept_support_value_0_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_accept_support_value_0_0"
+  },
+  {
+    "cnf_var": 1943,
+    "index": 43,
+    "name": "accept_support_value_0_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_accept_support_value_0_1"
+  },
+  {
+    "cnf_var": 1949,
+    "index": 44,
+    "name": "accept_support_value_1_0",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_accept_support_value_1_0"
+  },
+  {
+    "cnf_var": 1953,
+    "index": 45,
+    "name": "accept_support_value_1_1",
+    "z3_name": "fixture_multipaxos_sent_accept_has_propose_sf_accept_support_value_1_1"
+  }
+]

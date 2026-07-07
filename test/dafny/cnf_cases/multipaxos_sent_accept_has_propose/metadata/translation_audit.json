@@ -1,0 +1,15 @@
+[
+  {
+    "atom": "SentAcceptHasPropose",
+    "cnf_compatible": true,
+    "definition_closure": "[\"MultiPaxosProof.SentAcceptHasPropose\"]",
+    "definition_closure_hash": "49e7f2f1a8d267ca73e65f7d812c9564f7543681cdb1eb9e4071c92e7a325f96",
+    "equivalence": "",
+    "equivalent": false,
+    "error": "",
+    "expanded_helpers": "[]",
+    "source_kind": "real_tree",
+    "source_mode": "plugin",
+    "translated": true
+  }
+]

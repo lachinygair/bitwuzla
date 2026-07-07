@@ -1,0 +1,15 @@
+[
+  {
+    "atom": "RSL_Message2aHasValidBallotInv",
+    "cnf_compatible": true,
+    "definition_closure": "[\"RSL.Agent.RSL_Message2aHasValidBallotInv\"]",
+    "definition_closure_hash": "86d3fac1dbf0b9e27a9fa8525ef1aeb9f1b47bc61f117a8ab637eebf0ef885e1",
+    "equivalence": "unsat",
+    "equivalent": true,
+    "error": "",
+    "expanded_helpers": "[]",
+    "source_kind": "real_tree",
+    "source_mode": "plugin",
+    "translated": true
+  }
+]

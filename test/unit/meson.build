@@ -3,7 +3,8 @@ unit_tests = [
   ['api',
     [
       'api',
-      'capi'
+      'capi',
+      'cnf_map'
     ]
   ],
 
@@ -106,7 +107,8 @@ unit_tests = [
     [
       'aig_bitblaster',
       'aig_manager',
-      'aig_cnf'
+      'aig_cnf',
+      'aig_printer'
     ]
   ],
 

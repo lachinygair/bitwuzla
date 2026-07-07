@@ -1,0 +1,180 @@
+{
+  "Definitions": [
+    {
+      "BodyExpression": "forall pkt, k :: pkt in s.network && pkt.msg.SingleMessage? && pkt.msg.m.Delegate? && k in pkt.msg.m.h ==> HashtableLookup(pkt.msg.m.h, k) != ValueAbsent()",
+      "BodyExpressionTree": {
+        "Binders": [
+          {
+            "BindingId": "pkt",
+            "Name": "pkt",
+            "ResolvedType": "Packet",
+            "Type": "Packet"
+          },
+          {
+            "BindingId": "k",
+            "Name": "k",
+            "ResolvedType": "Key",
+            "Type": "Key"
+          }
+        ],
+        "Children": [
+          {
+            "Children": [
+              {
+                "ArgNodes": [
+                  {
+                    "Kind": "MemberSelect",
+                    "Member": "h",
+                    "Receiver": {
+                      "Kind": "MemberSelect",
+                      "Member": "m",
+                      "Receiver": {
+                        "Kind": "MemberSelect",
+                        "Member": "msg",
+                        "Receiver": {
+                          "BindingId": "pkt",
+                          "DafnyType": "Packet",
+                          "Kind": "Name",
+                          "Name": "pkt",
+                          "ResolvedType": "Packet"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "BindingId": "k",
+                    "DafnyType": "Key",
+                    "Kind": "Name",
+                    "Name": "k",
+                    "ResolvedType": "Key"
+                  }
+                ],
+                "Args": [
+                  "",
+                  ""
+                ],
+                "Kind": "Call",
+                "Name": "HashtableLookup"
+              },
+              {
+                "ArgNodes": [],
+                "Args": [],
+                "Constructor": "ValueAbsent",
+                "Datatype": "OptionalValue",
+                "Kind": "DatatypeValue"
+              }
+            ],
+            "Kind": "Binary",
+            "Op": "Neq"
+          }
+        ],
+        "Condition": {
+          "Children": [
+            {
+              "Children": [
+                {
+                  "BindingId": "pkt",
+                  "DafnyType": "Packet",
+                  "Kind": "Name",
+                  "Name": "pkt",
+                  "ResolvedType": "Packet"
+                },
+                {
+                  "Kind": "MemberSelect",
+                  "Member": "network",
+                  "Receiver": {
+                    "DafnyType": "SHT_State",
+                    "Kind": "Name",
+                    "Name": "s",
+                    "ResolvedType": "SHT_State"
+                  }
+                }
+              ],
+              "Kind": "Binary",
+              "Op": "In"
+            },
+            {
+              "Constructor": "SingleMessage",
+              "Datatype": "PMsg",
+              "Kind": "DatatypeTester",
+              "Receiver": {
+                "Kind": "MemberSelect",
+                "Member": "msg",
+                "Receiver": {
+                  "BindingId": "pkt",
+                  "DafnyType": "Packet",
+                  "Kind": "Name",
+                  "Name": "pkt",
+                  "ResolvedType": "Packet"
+                }
+              }
+            },
+            {
+              "Constructor": "Delegate",
+              "Datatype": "Message",
+              "Kind": "DatatypeTester",
+              "Receiver": {
+                "Kind": "MemberSelect",
+                "Member": "m",
+                "Receiver": {
+                  "Kind": "MemberSelect",
+                  "Member": "msg",
+                  "Receiver": {
+                    "BindingId": "pkt",
+                    "DafnyType": "Packet",
+                    "Kind": "Name",
+                    "Name": "pkt",
+                    "ResolvedType": "Packet"
+                  }
+                }
+              }
+            },
+            {
+              "Children": [
+                {
+                  "BindingId": "k",
+                  "DafnyType": "Key",
+                  "Kind": "Name",
+                  "Name": "k",
+                  "ResolvedType": "Key"
+                },
+                {
+                  "Kind": "MemberSelect",
+                  "Member": "h",
+                  "Receiver": {
+                    "Kind": "MemberSelect",
+                    "Member": "m",
+                    "Receiver": {
+                      "Kind": "MemberSelect",
+                      "Member": "msg",
+                      "Receiver": {
+                        "BindingId": "pkt",
+                        "DafnyType": "Packet",
+                        "Kind": "Name",
+                        "Name": "pkt",
+                        "ResolvedType": "Packet"
+                      }
+                    }
+                  }
+                }
+              ],
+              "Kind": "Binary",
+              "Op": "In"
+            }
+          ],
+          "Kind": "And"
+        },
+        "Kind": "Forall"
+      },
+      "DeclarationId": "SHT.Agent.DelegationMessagesCarryNoEmptyValues",
+      "FullyQualifiedName": "SHT.Agent.DelegationMessagesCarryNoEmptyValues",
+      "HasBody": true,
+      "Kind": "Predicate",
+      "Name": "DelegationMessagesCarryNoEmptyValues",
+      "Parameters": [],
+      "ReturnTypes": [
+        "bool"
+      ]
+    }
+  ]
+}

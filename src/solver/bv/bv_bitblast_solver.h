@@ -11,6 +11,8 @@
 #ifndef BZLA_SOLVER_BV_BV_BITBLAST_SOLVER_H_INCLUDED
 #define BZLA_SOLVER_BV_BV_BITBLAST_SOLVER_H_INCLUDED
 
+#include <array>
+
 #include "backtrack/backtrackable.h"
 #include "backtrack/vector.h"
 #include "bitblast/aig/aig_cnf.h"
@@ -65,7 +67,7 @@ class BvBitblastSolver : public Solver,
   /** Get statistics. */
   const auto& statistics() const { return d_stats; }
 
-  void push() override {}
+  void push() override;
   void pop() override;
 
   /** Get the associated SAT solver instance. */
@@ -99,6 +101,12 @@ class BvBitblastSolver : public Solver,
   void init_sat_solver();
 
   void register_distinct_n(const Node& node);
+
+  /**
+   * Register bits of named Bool/BV constants discovered by the bit-blaster
+   * since the last call as symbol bits with the AIG printer.
+   */
+  void register_symbol_bits();
 
   /** Process registered equality heuristics. */
   void process_pending_eq_heuristics();
@@ -137,8 +145,18 @@ class BvBitblastSolver : public Solver,
 
   /** Option to print AIGER/CNF to file. */
   bool d_opt_print_aig;
+  /** Option to print CNF symbol map to file. */
+  bool d_opt_symbol_map;
   /** The AIG printer. */
   bitblast::aig::AigPrinter d_aig_printer;
+  /** Number of bit-blaster constants already registered as symbol bits. */
+  size_t d_num_registered_consts = 0;
+  /**
+   * AIG printer state per backtrack level (number of outputs, symbol bits,
+   * duplicate marks, registered constants), used to synchronize the printer
+   * with pop().
+   */
+  std::vector<std::array<size_t, 4>> d_printer_snapshots;
 
   /** True if produce-interpolants is enabled. */
   bool d_produce_interpolants = false;
